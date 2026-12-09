@@ -25,3 +25,59 @@ stages:
       md5: 3a5765043c4aaee02e63d78a2c25e972
       size: 2435
       isexec: true
+  retrieve:
+    cmd: python scripts/01_retrieve.py --params params.yaml
+    deps:
+    - path: data/manifests/series.csv
+      hash: md5
+      md5: 3a5765043c4aaee02e63d78a2c25e972
+      size: 2435
+      isexec: true
+    - path: scripts/01_retrieve.py
+      hash: md5
+      md5: 03b1f659b8aa2464d19c4f72b4a317a2
+      size: 3178
+      isexec: true
+    params:
+      params.yaml:
+        preprocess:
+          source_directory: data/dicom/downloads
+          destination_directory: data/dicom/processed
+          dataset_labels: dicom.csv
+          dataset_images: images
+        retrieve:
+          manifest_csv: data/manifests/series.csv
+          username: admin
+          password_file: secrets/orthanc_password.txt
+    outs:
+    - path: data/dicom/downloads
+      hash: md5
+      md5: 053501bc3bb107150cd158eca9ebe008.dir
+      size: 9949913
+      nfiles: 5
+  preprocess:
+    cmd: python scripts/02_preprocess.py --params params.yaml
+    deps:
+    - path: data/dicom/downloads
+      hash: md5
+      md5: 053501bc3bb107150cd158eca9ebe008.dir
+      size: 9949913
+      nfiles: 5
+    - path: scripts/02_preprocess.py
+      hash: md5
+      md5: 283af32712d6cb44c154a7bd211603bf
+      size: 1617
+      isexec: true
+    params:
+      params.yaml:
+        preprocess:
+          source_directory: data/dicom/downloads
+          destination_directory: data/dicom/processed
+          dataset_labels: dicom.csv
+          dataset_images: images
+    outs:
+    - path: data/dicom/processed
+      hash: md5
+      md5: 53ae6c03b082c5a428b7b2902ebf83eb.dir
+      size: 56569412
+      nfiles: 386
