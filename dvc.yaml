@@ -15,7 +15,8 @@ stages:
       - data/manifests/series.csv
       - scripts/01_retrieve.py
     outs:
-      - data/dicom/downloads
+      - data/dicom/downloads:
+          cache: false
     params:
       - retrieve
       - preprocess
