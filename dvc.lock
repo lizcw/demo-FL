@@ -1,0 +1,16 @@
+schema: '2.0'
+stages:
+  manifest:
+    cmd: python scripts/00_manifest.py --params params.yaml
+    params:
+      params.yaml:
+        manifest:
+          json_file: data/orthanc/orthanc_scans.json
+          dicom_dir: data/dicom/raw
+          option: json
+    outs:
+    - path: data/manifests/series.csv
+      hash: md5
+      md5: 3a5765043c4aaee02e63d78a2c25e972
+      size: 2435
+      isexec: true

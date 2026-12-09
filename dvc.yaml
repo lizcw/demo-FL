@@ -1,5 +1,11 @@
 stages:
-
+  manifest:
+    cmd: python scripts/00_manifest.py --params params.yaml
+    outs: 
+      - data/manifests/series.csv
+    params:
+      - manifest
+      
   retrieve:
     cmd: python scripts/01_retrieve.py --params params.yaml
     deps:

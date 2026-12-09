@@ -1,7 +1,7 @@
 manifest:
   json_file: data/orthanc/orthanc_scans.json
   dicom_dir: data/dicom/raw
-  option: dicom-dir
+  option: json
 
 retrieve:
   manifest_csv: data/manifests/series.csv
