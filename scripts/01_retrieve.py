@@ -59,7 +59,7 @@ if __name__ == '__main__':
         raise Exception(f"No pipeline parameters found: {args.params}")
 
     PROJECT_ROOT = find_project_root()
-    SERIES_CSV = params['retrieve']['series_csv']
+    SERIES_CSV = params['retrieve']['manifest_csv']
     SOURCE_DIRECTORY: str = params['preprocess']['source_directory']
     USERNAME = params['retrieve']['username']
     PASSWORD = None

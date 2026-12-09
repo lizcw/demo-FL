@@ -10,7 +10,7 @@ retrieve:
 
 preprocess:
   source_directory: data/dicom/downloads
-  destination_directory: data/dicom/raw
+  destination_directory: data/dicom/processed
   dataset_labels: dicom.csv
   dataset_images: images
 
