@@ -2,6 +2,12 @@ schema: '2.0'
 stages:
   manifest:
     cmd: python scripts/00_manifest.py --params params.yaml
+    deps:
+    - path: scripts/00_manifest.py
+      hash: md5
+      md5: 7d955ca2fdd8e47110b7cc38968a970d
+      size: 4029
+      isexec: true
     params:
       params.yaml:
         manifest:
