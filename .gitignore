@@ -228,3 +228,4 @@ __marimo__/
 /backups
 data/orthanc/orthanc_scans.json
 data/orthanc/orthanc_scans.csv
+/data/dicom
