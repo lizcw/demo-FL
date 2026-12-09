@@ -224,3 +224,6 @@ __marimo__/
 
 
 /secrets
+.vscode/settings.json
+/backups
+data/orthanc/orthanc_scans.json
