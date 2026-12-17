@@ -1,0 +1,6 @@
+outs:
+- md5: 1c75f6ec861b6212e1901a20c75bc8a6.dir
+  size: 56991665
+  nfiles: 7
+  hash: md5
+  path: cifar10_part_2

@@ -222,13 +222,20 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
+# Secrets
 /secrets
-.vscode/settings.json
+
+# VSCode
+.vscode
+
+# Data
 /backups
 data/orthanc/orthanc_scans.json
 data/orthanc/orthanc_scans.csv
 /data/dicom
 /certificates
-/datasets
 /keys
+
+# Versioned data in DVC
+datasets/cifar10_part_1
+/datasets/cifar10_part_2
