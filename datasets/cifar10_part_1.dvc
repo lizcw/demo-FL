@@ -1,0 +1,6 @@
+outs:
+- md5: 9700c334b8c2b21f9c596f73d5360f4a.dir
+  size: 57045785
+  nfiles: 7
+  hash: md5
+  path: cifar10_part_1
